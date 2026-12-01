@@ -211,7 +211,7 @@
    "controllo"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-11-27"
+  "ultimo": "2026-12-01"
  },
  "AVGO": {
   "gruppi": [
@@ -759,7 +759,7 @@
    "controllo"
   ],
   "primo": "2026-11-24",
-  "ultimo": "2026-11-24"
+  "ultimo": "2026-12-01"
  },
  "GEV": {
   "gruppi": [
@@ -767,7 +767,7 @@
    "controllo"
   ],
   "primo": "2026-10-22",
-  "ultimo": "2026-11-11"
+  "ultimo": "2026-12-01"
  },
  "GL": {
   "gruppi": [
@@ -799,7 +799,7 @@
    "picco+folla"
   ],
   "primo": "2026-11-17",
-  "ultimo": "2026-11-25"
+  "ultimo": "2026-12-01"
  },
  "GOLD": {
   "gruppi": [
@@ -910,7 +910,7 @@
    "folla"
   ],
   "primo": "2026-10-13",
-  "ultimo": "2026-11-05"
+  "ultimo": "2026-12-01"
  },
  "IA": {
   "gruppi": [
@@ -925,7 +925,7 @@
    "controllo"
   ],
   "primo": "2026-10-19",
-  "ultimo": "2026-11-27"
+  "ultimo": "2026-12-01"
  },
  "IBM": {
   "gruppi": [
@@ -971,7 +971,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-11-26"
+  "ultimo": "2026-12-01"
  },
  "INTU": {
   "gruppi": [
@@ -1021,7 +1021,7 @@
    "folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-11-27"
+  "ultimo": "2026-12-01"
  },
  "JUST": {
   "gruppi": [
@@ -1237,7 +1237,7 @@
    "folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-11-27"
+  "ultimo": "2026-12-01"
  },
  "MSCI": {
   "gruppi": [
@@ -1475,7 +1475,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-11-27"
+  "ultimo": "2026-12-01"
  },
  "PRME": {
   "gruppi": [
@@ -1643,7 +1643,7 @@
    "folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-11-27"
+  "ultimo": "2026-12-01"
  },
  "SCHG": {
   "gruppi": [
@@ -1758,7 +1758,7 @@
    "controllo"
   ],
   "primo": "2026-10-29",
-  "ultimo": "2026-10-29"
+  "ultimo": "2026-12-01"
  },
  "SOFI": {
   "gruppi": [
@@ -1829,6 +1829,13 @@
   ],
   "primo": "2026-11-25",
   "ultimo": "2026-11-25"
+ },
+ "TD": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-01",
+  "ultimo": "2026-12-01"
  },
  "TDS": {
   "gruppi": [
