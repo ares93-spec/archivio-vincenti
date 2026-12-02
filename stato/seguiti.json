@@ -103,6 +103,13 @@
   "primo": "2026-11-20",
   "ultimo": "2026-11-27"
  },
+ "ALAB": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-02",
+  "ultimo": "2026-12-02"
+ },
  "AMAT": {
   "gruppi": [
    "controllo"
@@ -581,7 +588,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-11-27"
+  "ultimo": "2026-12-02"
  },
  "DLR": {
   "gruppi": [
@@ -910,7 +917,7 @@
    "controllo"
   ],
   "primo": "2026-10-19",
-  "ultimo": "2026-12-01"
+  "ultimo": "2026-12-02"
  },
  "IBM": {
   "gruppi": [
@@ -926,7 +933,7 @@
    "controllo"
   ],
   "primo": "2026-10-28",
-  "ultimo": "2026-10-28"
+  "ultimo": "2026-12-02"
  },
  "IE": {
   "gruppi": [
@@ -973,7 +980,7 @@
    "picco"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-11-27"
+  "ultimo": "2026-12-02"
  },
  "IQ": {
   "gruppi": [
@@ -1067,7 +1074,7 @@
    "folla"
   ],
   "primo": "2026-10-13",
-  "ultimo": "2026-11-04"
+  "ultimo": "2026-12-02"
  },
  "LIVE": {
   "gruppi": [
@@ -1088,7 +1095,7 @@
    "controllo"
   ],
   "primo": "2026-10-15",
-  "ultimo": "2026-11-26"
+  "ultimo": "2026-12-02"
  },
  "LULU": {
   "gruppi": [
@@ -1149,7 +1156,7 @@
    "controllo"
   ],
   "primo": "2026-11-12",
-  "ultimo": "2026-11-12"
+  "ultimo": "2026-12-02"
  },
  "MCD": {
   "gruppi": [
@@ -1230,7 +1237,7 @@
    "folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-01"
+  "ultimo": "2026-12-02"
  },
  "MSCI": {
   "gruppi": [
@@ -1261,7 +1268,7 @@
    "controllo"
   ],
   "primo": "2026-11-26",
-  "ultimo": "2026-11-26"
+  "ultimo": "2026-12-02"
  },
  "MSTR": {
   "gruppi": [
@@ -1439,6 +1446,13 @@
   "primo": "2026-11-19",
   "ultimo": "2026-11-19"
  },
+ "PINS": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-02",
+  "ultimo": "2026-12-02"
+ },
  "PLTR": {
   "gruppi": [
    "picco+folla",
@@ -1485,7 +1499,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-22",
-  "ultimo": "2026-11-27"
+  "ultimo": "2026-12-02"
  },
  "PUMP": {
   "gruppi": [
@@ -1493,7 +1507,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-22",
-  "ultimo": "2026-11-25"
+  "ultimo": "2026-12-02"
  },
  "QCOM": {
   "gruppi": [
@@ -1637,7 +1651,7 @@
    "folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-01"
+  "ultimo": "2026-12-02"
  },
  "SCHG": {
   "gruppi": [
@@ -1674,7 +1688,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-11-26"
+  "ultimo": "2026-12-02"
  },
  "SH": {
   "gruppi": [
