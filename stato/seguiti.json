@@ -42,7 +42,7 @@
    "controllo"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-02"
+  "ultimo": "2026-12-03"
  },
  "ABB": {
   "gruppi": [
@@ -137,7 +137,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-02"
+  "ultimo": "2026-12-03"
  },
  "AMZN": {
   "gruppi": [
@@ -146,7 +146,7 @@
    "controllo"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-02"
+  "ultimo": "2026-12-03"
  },
  "AN": {
   "gruppi": [
@@ -168,13 +168,6 @@
   ],
   "primo": "2026-11-25",
   "ultimo": "2026-11-25"
- },
- "ANTX": {
-  "gruppi": [
-   "controllo"
-  ],
-  "primo": "2026-10-28",
-  "ultimo": "2026-10-28"
  },
  "APLD": {
   "gruppi": [
@@ -200,7 +193,14 @@
    "controllo"
   ],
   "primo": "2026-11-04",
-  "ultimo": "2026-11-13"
+  "ultimo": "2026-12-03"
+ },
+ "ARQQ": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-03",
+  "ultimo": "2026-12-03"
  },
  "AS": {
   "gruppi": [
@@ -406,6 +406,13 @@
   "primo": "2026-11-09",
   "ultimo": "2026-12-02"
  },
+ "CIBR": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-03",
+  "ultimo": "2026-12-03"
+ },
  "CL": {
   "gruppi": [
    "controllo"
@@ -419,13 +426,6 @@
   ],
   "primo": "2026-11-18",
   "ultimo": "2026-11-18"
- },
- "CMG": {
-  "gruppi": [
-   "controllo"
-  ],
-  "primo": "2026-10-22",
-  "ultimo": "2026-10-28"
  },
  "CMPS": {
   "gruppi": [
@@ -467,10 +467,11 @@
  },
  "CRM": {
   "gruppi": [
-   "controllo"
+   "controllo",
+   "picco+folla"
   ],
   "primo": "2026-11-17",
-  "ultimo": "2026-11-17"
+  "ultimo": "2026-12-03"
  },
  "CROX": {
   "gruppi": [
@@ -486,7 +487,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-14",
-  "ultimo": "2026-12-01"
+  "ultimo": "2026-12-03"
  },
  "CRWV": {
   "gruppi": [
@@ -650,10 +651,11 @@
  },
  "ECC": {
   "gruppi": [
-   "folla"
+   "folla",
+   "picco+folla"
   ],
   "primo": "2026-12-01",
-  "ultimo": "2026-12-01"
+  "ultimo": "2026-12-03"
  },
  "ELAB": {
   "gruppi": [
@@ -685,7 +687,7 @@
    "controllo"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-02"
+  "ultimo": "2026-12-03"
  },
  "EVER": {
   "gruppi": [
@@ -746,13 +748,6 @@
   "primo": "2026-10-13",
   "ultimo": "2026-11-12"
  },
- "FTNT": {
-  "gruppi": [
-   "picco+folla"
-  ],
-  "primo": "2026-10-28",
-  "ultimo": "2026-10-28"
- },
  "GE": {
   "gruppi": [
    "controllo"
@@ -760,13 +755,20 @@
   "primo": "2026-11-24",
   "ultimo": "2026-12-01"
  },
+ "GEO": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-03",
+  "ultimo": "2026-12-03"
+ },
  "GEV": {
   "gruppi": [
    "picco",
    "controllo"
   ],
   "primo": "2026-10-22",
-  "ultimo": "2026-12-01"
+  "ultimo": "2026-12-03"
  },
  "GL": {
   "gruppi": [
@@ -814,7 +816,7 @@
    "controllo"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-02"
+  "ultimo": "2026-12-03"
  },
  "GOOGL": {
   "gruppi": [
@@ -822,7 +824,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-02"
+  "ultimo": "2026-12-03"
  },
  "GP": {
   "gruppi": [
@@ -869,7 +871,7 @@
    "folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-01"
+  "ultimo": "2026-12-03"
  },
  "HOUR": {
   "gruppi": [
@@ -926,7 +928,7 @@
    "folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-02"
+  "ultimo": "2026-12-03"
  },
  "ICE": {
   "gruppi": [
@@ -963,7 +965,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-01"
+  "ultimo": "2026-12-03"
  },
  "INTU": {
   "gruppi": [
@@ -971,6 +973,13 @@
   ],
   "primo": "2026-11-19",
   "ultimo": "2026-11-19"
+ },
+ "IONQ": {
+  "gruppi": [
+   "picco+folla"
+  ],
+  "primo": "2026-12-03",
+  "ultimo": "2026-12-03"
  },
  "IP": {
   "gruppi": [
@@ -1020,7 +1029,7 @@
    "controllo"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-11-27"
+  "ultimo": "2026-12-03"
  },
  "KMB": {
   "gruppi": [
@@ -1047,10 +1056,11 @@
  "LAES": {
   "gruppi": [
    "folla",
-   "controllo"
+   "controllo",
+   "picco+folla"
   ],
   "primo": "2026-12-01",
-  "ultimo": "2026-12-02"
+  "ultimo": "2026-12-03"
  },
  "LEE": {
   "gruppi": [
@@ -1202,7 +1212,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-01"
+  "ultimo": "2026-12-03"
  },
  "MO": {
   "gruppi": [
@@ -1253,7 +1263,7 @@
    "controllo"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-02"
+  "ultimo": "2026-12-03"
  },
  "MSOS": {
   "gruppi": [
@@ -1277,7 +1287,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-13",
-  "ultimo": "2026-12-02"
+  "ultimo": "2026-12-03"
  },
  "MU": {
   "gruppi": [
@@ -1285,7 +1295,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-02"
+  "ultimo": "2026-12-03"
  },
  "NBIS": {
   "gruppi": [
@@ -1293,7 +1303,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-02"
+  "ultimo": "2026-12-03"
  },
  "NE": {
   "gruppi": [
@@ -1305,10 +1315,11 @@
  "NET": {
   "gruppi": [
    "controllo",
-   "picco"
+   "picco",
+   "picco+folla"
   ],
   "primo": "2026-10-27",
-  "ultimo": "2026-11-05"
+  "ultimo": "2026-12-03"
  },
  "NFLX": {
   "gruppi": [
@@ -1317,7 +1328,7 @@
    "controllo"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-11-19"
+  "ultimo": "2026-12-03"
  },
  "NKE": {
   "gruppi": [
@@ -1355,7 +1366,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-02"
+  "ultimo": "2026-12-03"
  },
  "NYT": {
   "gruppi": [
@@ -1374,7 +1385,7 @@
    "picco+folla"
   ],
   "primo": "2026-11-09",
-  "ultimo": "2026-12-02"
+  "ultimo": "2026-12-03"
  },
  "OKLO": {
   "gruppi": [
@@ -1423,7 +1434,7 @@
    "folla"
   ],
   "primo": "2026-11-18",
-  "ultimo": "2026-12-01"
+  "ultimo": "2026-12-03"
  },
  "PB": {
   "gruppi": [
@@ -1485,13 +1496,6 @@
   "primo": "2026-10-09",
   "ultimo": "2026-12-02"
  },
- "PRME": {
-  "gruppi": [
-   "controllo"
-  ],
-  "primo": "2026-10-28",
-  "ultimo": "2026-10-28"
- },
  "PS": {
   "gruppi": [
    "controllo",
@@ -1523,6 +1527,13 @@
   ],
   "primo": "2026-11-20",
   "ultimo": "2026-11-26"
+ },
+ "RBRK": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-03",
+  "ultimo": "2026-12-03"
  },
  "RCAT": {
   "gruppi": [
@@ -1561,7 +1572,7 @@
    "picco"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-11-27"
+  "ultimo": "2026-12-03"
  },
  "RKT": {
   "gruppi": [
@@ -1759,14 +1770,15 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-02"
+  "ultimo": "2026-12-03"
  },
  "SNOW": {
   "gruppi": [
-   "controllo"
+   "controllo",
+   "folla"
   ],
   "primo": "2026-10-29",
-  "ultimo": "2026-12-01"
+  "ultimo": "2026-12-03"
  },
  "SOFI": {
   "gruppi": [
@@ -1799,7 +1811,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-02"
+  "ultimo": "2026-12-03"
  },
  "SPMO": {
   "gruppi": [
@@ -1808,6 +1820,13 @@
   ],
   "primo": "2026-10-23",
   "ultimo": "2026-11-26"
+ },
+ "SSL": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-03",
+  "ultimo": "2026-12-03"
  },
  "STRL": {
   "gruppi": [
@@ -1878,7 +1897,7 @@
    "controllo"
   ],
   "primo": "2026-10-20",
-  "ultimo": "2026-11-26"
+  "ultimo": "2026-12-03"
  },
  "TSLA": {
   "gruppi": [
@@ -1887,7 +1906,7 @@
    "controllo"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-02"
+  "ultimo": "2026-12-03"
  },
  "TSM": {
   "gruppi": [
@@ -2006,13 +2025,6 @@
   "primo": "2026-11-12",
   "ultimo": "2026-11-12"
  },
- "VRT": {
-  "gruppi": [
-   "picco+folla"
-  ],
-  "primo": "2026-10-28",
-  "ultimo": "2026-10-28"
- },
  "VST": {
   "gruppi": [
    "controllo",
@@ -2043,7 +2055,7 @@
    "controllo"
   ],
   "primo": "2026-10-15",
-  "ultimo": "2026-12-01"
+  "ultimo": "2026-12-03"
  },
  "VXX": {
   "gruppi": [
@@ -2141,13 +2153,6 @@
   "primo": "2026-11-20",
   "ultimo": "2026-11-20"
  },
- "XOM": {
-  "gruppi": [
-   "controllo"
-  ],
-  "primo": "2026-10-28",
-  "ultimo": "2026-10-28"
- },
  "XT": {
   "gruppi": [
    "controllo"
@@ -2163,7 +2168,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-02"
+  "ultimo": "2026-12-03"
  },
  "ZS": {
   "gruppi": [
