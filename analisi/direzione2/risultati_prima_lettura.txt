@@ -1,0 +1,76 @@
+=== 0. Archivio Cboe ===
+sedute con file Cboe: 29, dal 2026-10-09 al 2026-11-18
+giorni feriali senza file Cboe fino al 2026-12-03: 11 (2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03) [26/11 Thanksgiving: borsa chiusa]
+sedute in cui il picco della Cboe non è contenuto nel picco ricalcolato da ApeWisdom: 0
+titoli nel picco per seduta: media 7.0; controlli con catena per seduta: media 13.8
+
+=== 1. Conteggio degli eventi (sezione 3) ===
+eventi totali (archivio 9/10-2026-11-18): 107; con catena Cboe a t: 101
+eventi con la seduta t+20 nell'archivio: 41 (con catena a t: 40)
+  di cui con storia di 35 giorni completa (t >= 13/11/2026): 0
+  di cui il primo giorno dell'archivio (9/10, nessuna storia): 4
+eventi per seduta: 09/10 4, 12/10 12, 13/10 4, 14/10 7, 15/10 0, 16/10 5, 19/10 2, 20/10 5, 21/10 2, 22/10 7, 23/10 3, 26/10 7, 27/10 4, 28/10 4, 29/10 4, 30/10 3, 02/11 1, 03/11 0, 04/11 2, 05/11 18, 06/11 0, 09/11 1, 10/11 0, 11/11 2, 12/11 4, 13/11 0, 16/11 0, 17/11 3, 18/11 3
+media eventi per seduta, escluso il 9/10: 3.68; solo sedute con storia completa (4): 1.50
+
+=== 2. Eventi utilizzabili per le misure ===
+eventi con t+20 nell'archivio: 41; giorni con eventi: 8; controlli in quei giorni: 113
+  M1: eventi con la misura 39, controlli 105
+  M2_5: eventi con la misura 40, controlli 113
+  M2_20: eventi con la misura 40, controlli 112
+  M3_5: eventi con la misura 40, controlli 113
+  M3_20: eventi con la misura 40, controlli 113
+
+=== 3. Test (lettura intermedia: il verdetto resta all'8/1/2027) ===
+M1 in multipli del movimento implicito; M2 in punti di volatilità (IV x 100); M3 in %.
+diff g. = media sugli eventi di (evento - media controlli dello stesso giorno), statistica del test;
+diff aggr = media eventi - media controlli senza appaiare i giorni (prima versione, solo per trasparenza).
+
+--- tutti gli eventi con t+20 ---
+misura   n ev n ctr  media ev media ctr  diff g. diff aggr   med ev  med ctr p 2 code p 1 coda  segno atteso
+M1         39   105     0.815     0.793    0.009     0.022    0.557    0.649   0.9468   0.5337  negativo -> no
+M2_5       40   113     4.303     4.295   -0.503     0.007    1.537    1.790   0.7982   0.4051  negativo -> sì
+M2_20      40   112     5.126     7.505   -1.170    -2.379    0.323    2.703   0.8785   0.5635  negativo -> sì
+M3_5       40   113    -3.631    -2.356   -0.693    -1.275   -1.997   -1.324   0.6624   0.3307  negativo -> sì
+M3_20      40   113   -13.241   -10.280   -4.193    -2.961  -13.091  -10.221   0.2951   0.1498  negativo -> sì
+
+Due metà: prima fino al 2026-10-13 (20 eventi), seconda dopo (21 eventi)
+
+--- prima metà ---
+misura   n ev n ctr  media ev media ctr  diff g. diff aggr   med ev  med ctr p 2 code p 1 coda  segno atteso
+M1         19    39     1.219     1.106    0.196     0.113    1.208    0.870      nan      nan  negativo -> no
+M2_5       20    43     8.412     7.677    0.749     0.735    4.988    1.995      nan      nan  negativo -> no
+M2_20      20    42     7.827     5.652    3.162     2.175   -0.457    2.510      nan      nan  negativo -> no
+M3_5       20    43    -5.087    -5.403   -0.038     0.316   -3.051   -4.180      nan      nan  negativo -> sì
+M3_20      20    43   -15.099   -10.730   -5.255    -4.369  -15.858  -10.978      nan      nan  negativo -> sì
+
+--- seconda metà ---
+misura   n ev n ctr  media ev media ctr  diff g. diff aggr   med ev  med ctr p 2 code p 1 coda  segno atteso
+M1         20    66     0.432     0.608   -0.170    -0.176    0.323    0.435      nan      nan  negativo -> sì
+M2_5       20    70     0.193     2.218   -1.755    -2.026   -0.560    1.313      nan      nan  negativo -> sì
+M2_20      20    70     2.425     8.617   -5.501    -6.193    1.515    3.570      nan      nan  negativo -> sì
+M3_5       20    70    -2.174    -0.484   -1.349    -1.690   -0.817   -0.304      nan      nan  negativo -> sì
+M3_20      20    70   -11.383   -10.003   -3.130    -1.380   -8.368   -9.963      nan      nan  negativo -> sì
+
+--- controllo di robustezza: senza gli eventi del 9/10 (storia a ritroso assente) ---
+misura   n ev n ctr  media ev media ctr  diff g. diff aggr   med ev  med ctr p 2 code p 1 coda  segno atteso
+M1         36    94     0.744     0.699    0.003     0.045    0.551    0.576   0.9786   0.5130  negativo -> no
+M2_5       36   100     3.601     3.195   -0.321     0.406    1.355    1.578   0.8751   0.4315  negativo -> sì
+M2_20      36    99     5.101     7.073   -0.694    -1.972    0.323    2.245   0.9353   0.6163  negativo -> sì
+M3_5       36   100    -3.768    -1.759   -1.276    -2.009   -1.997   -1.255   0.3890   0.1961  negativo -> sì
+M3_20      36   100   -13.805    -9.758   -5.339    -4.046  -13.091   -9.963   0.2007   0.1034  negativo -> sì
+
+Utili: file delle date non disponibile, divisione con/senza utili saltata.
+
+=== 4. Criteri della sezione 3 (stato alla prima lettura) ===
+eventi con 20 sedute: 41 (servono 100)
+
+=== 5. Quando si arriva a 100 eventi con 20 sedute ===
+eventi dal 2026-10-22 in poi: la seduta t+20 cade dopo il 2026-11-18, quindi dentro il buco della Cboe: non avranno mai le 20 sedute (66 eventi persi per M2_20 e M3_20)
+se la raccolta Cboe riparte il 2026-12-07: mancano 59 eventi
+  ritmo 1.50 eventi/seduta, storia di 35 giorni completa (13-18/11): 40 sedute di eventi (fino al 2027-02-03), 100° evento con 20 sedute il 2027-03-04
+  ritmo 2.75 eventi/seduta, dal 3/11 (almeno 25 giorni di storia): 22 sedute di eventi (fino al 2027-01-07), 100° evento con 20 sedute il 2027-02-05
+  ritmo 3.68 eventi/seduta, tutte le sedute escluso il 9/10 (storia corta: sovrastima): 17 sedute di eventi (fino al 2026-12-30), 100° evento con 20 sedute il 2027-01-29
+se la raccolta Cboe riparte il 2027-01-04: mancano 59 eventi
+  ritmo 1.50 eventi/seduta, storia di 35 giorni completa (13-18/11): 40 sedute di eventi (fino al 2027-03-02), 100° evento con 20 sedute il 2027-03-31
+  ritmo 2.75 eventi/seduta, dal 3/11 (almeno 25 giorni di storia): 22 sedute di eventi (fino al 2027-02-03), 100° evento con 20 sedute il 2027-03-04
+  ritmo 3.68 eventi/seduta, tutte le sedute escluso il 9/10 (storia corta: sovrastima): 17 sedute di eventi (fino al 2027-01-27), 100° evento con 20 sedute il 2027-02-25

@@ -109,7 +109,7 @@ un'operatività.
 |---|---|
 | venerdì 23/10/2026 | Controllo tecnico: errori, dimensioni, tempi del giro → [resoconto](analisi/resoconti/2026-10-23_controllo_tecnico.md) |
 | lunedì 9/11/2026 | Polymarket meteo e macro: analisi del Test 1 e verifica dell'ipotesi esplorativa (sezione 5), fatte → [resoconto](analisi/resoconti/2026-11-09_polymarket_meteo_macro.md) |
-| venerdì 4/12/2026 | Prima lettura della direzione 2 (circa 8 settimane), solo se ci sono almeno 100 eventi |
+| venerdì 4/12/2026 | Prima lettura della direzione 2 (circa 8 settimane), solo se ci sono almeno 100 eventi: **41 eventi**, lettura rinviata; Cboe ferma dal 19/11 (403), 100 eventi non prima di febbraio-marzo 2027 → [resoconto](analisi/resoconti/2026-12-04_direzione2_prima_lettura.md) |
 | venerdì 8/1/2027 | Verdetto della direzione 2 (circa 12 settimane) |
 | lunedì 11/1/2027 | Prima prova di persistenza di Polymarket e Hyperliquid (3 mesi), solo se la direzione 2 ha dato un esito chiaro |
 | venerdì 9/4/2027 | Verdetto di persistenza delle direzioni 3 e 4 (6 mesi) |

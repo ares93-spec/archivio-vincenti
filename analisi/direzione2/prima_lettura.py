@@ -18,11 +18,16 @@ scritta qui sotto PRIMA di calcolare le misure (commit precedente all'esecuzione
   - M2 = iv_atm(t+k) - iv_atm(t), dove a ogni data si prende la prima scadenza con 20 <= gg <= 50 (scadenza
     a durata quasi costante: quella scelta a t a t+20 sarebbe spesso già scaduta); in punti di volatilità;
   - M3 = close(t+k)/close(t) - 1;
-  - statistica = media degli eventi meno media dei controlli, solo nei giorni con almeno un evento e un controllo
-    con la misura; controllo = titoli con gruppo "controllo" quel giorno (estratti a caso, senza picco);
+  - statistica = media, sugli eventi, di (misura dell'evento - media dei controlli dello stesso giorno), solo nei
+    giorni con almeno un evento e un controllo con la misura; controllo = titoli con gruppo "controllo" quel giorno
+    (estratti a caso, senza picco). CORREZIONE del 4/12/2026, dopo la prima esecuzione: la versione committata
+    prima confrontava la media di tutti gli eventi con la media di tutti i controlli; con giorni molto sbilanciati
+    (12 eventi il 12/10) mescola l'effetto del giorno, e il README chiede il confronto con i controlli dello stesso
+    giorno. La vecchia statistica resta stampata accanto ("diff aggregata") per trasparenza;
   - permutazione: 10.000 rimescolamenti delle etichette evento/controllo dentro lo stesso giorno, seme 20261204;
     p a due code (principale) e a una coda nella direzione dell'ipotesi;
-  - due metà: eventi ordinati per data e divisi per giorni interi alla mediana;
+  - due metà: eventi ordinati per data e divisi per giorni interi, al taglio più vicino alla metà degli eventi
+    (CORREZIONE del 4/12/2026: la prima versione tagliava al primo giorno oltre la metà, 27 contro 14);
   - utili: si escludono gli eventi con una data utili a meno di 7 giorni di calendario (prima o dopo) da t.
 """
 import datetime as dt
@@ -203,52 +208,61 @@ for m in MISURE:
     print(f'  {m}: eventi con la misura {ne[m].notna().sum()}, controlli {tab.loc[tab.evento == 0, m].notna().sum()}')
 
 
-def differenza(t, m, perm=False, rng=None):
+def prepara(t, m):
     t = t[t[m].notna()]
     giorni = t.groupby('data').evento.agg(['sum', 'count'])
     buoni = giorni[(giorni['sum'] > 0) & (giorni['sum'] < giorni['count'])].index
-    t = t[t.data.isin(buoni)]
+    return t[t.data.isin(buoni)], buoni
+
+
+def stat_giorno(x, lab, gruppi):
+    """media sugli eventi di (evento - media dei controlli dello stesso giorno)"""
+    tot, n = 0.0, 0
+    for g in gruppi:
+        e, c = x[g][lab[g] == 1], x[g][lab[g] == 0]
+        tot += (e - c.mean()).sum()
+        n += len(e)
+    return tot / n
+
+
+def differenza(t, m, perm=False, rng=None):
+    t, buoni = prepara(t, m)
     if t.empty:
-        return np.nan, 0, 0, np.nan
+        return np.nan, np.nan, 0, 0, None
     x, lab = t[m].to_numpy(), t.evento.to_numpy()
-    oss = x[lab == 1].mean() - x[lab == 0].mean()
-    if not perm:
-        return oss, int(lab.sum()), int((lab == 0).sum()), np.nan
     gruppi = [np.flatnonzero(t.data.to_numpy() == d) for d in buoni]
-    n1 = lab.sum()
-    tot = x.sum()
+    oss = stat_giorno(x, lab, gruppi)
+    aggr = x[lab == 1].mean() - x[lab == 0].mean()
+    if not perm:
+        return oss, aggr, int(lab.sum()), int((lab == 0).sum()), None
     dist = np.empty(RIPETIZIONI)
     for j in range(RIPETIZIONI):
         l2 = lab.copy()
         for g in gruppi:
             l2[g] = rng.permutation(lab[g])
-        s1 = x[l2 == 1].sum()
-        dist[j] = s1 / n1 - (tot - s1) / (len(x) - n1)
-    p2 = (np.sum(np.abs(dist) >= abs(oss)) + 1) / (RIPETIZIONI + 1)
-    return oss, int(n1), int((lab == 0).sum()), (p2, dist)
+        dist[j] = stat_giorno(x, l2, gruppi)
+    return oss, aggr, int(lab.sum()), int((lab == 0).sum()), dist
 
 
 def tabella(t, titolo, perm=True):
     print()
     print(f'--- {titolo} ---')
-    print(f'{"misura":7} {"n ev":>5} {"n ctr":>5} {"media ev":>9} {"media ctr":>9} {"diff":>8} {"med ev":>8} '
-          f'{"med ctr":>8} {"p 2 code":>8} {"p 1 coda":>8}  segno atteso')
+    print(f'{"misura":7} {"n ev":>5} {"n ctr":>5} {"media ev":>9} {"media ctr":>9} {"diff g.":>8} {"diff aggr":>9} '
+          f'{"med ev":>8} {"med ctr":>8} {"p 2 code":>8} {"p 1 coda":>8}  segno atteso')
     rng = np.random.default_rng(SEME)
     for m in MISURE:
-        oss, n1, n0, extra = differenza(t, m, perm=perm, rng=rng)
+        oss, aggr, n1, n0, dist = differenza(t, m, perm=perm, rng=rng)
         if not n1:
             print(f'{m:7} nessun dato')
             continue
-        tt = t[t[m].notna()]
-        tt = tt[tt.data.isin(tt[tt.evento == 1].data)]
+        tt, _ = prepara(t, m)
         ev_, ct_ = tt[tt.evento == 1][m], tt[tt.evento == 0][m]
         p2 = p1 = np.nan
-        if perm:
-            p2, dist = extra
+        if dist is not None:
+            p2 = (np.sum(np.abs(dist) >= abs(oss)) + 1) / (RIPETIZIONI + 1)
             p1 = (np.sum(SEGNO_IPOTESI[m] * dist >= SEGNO_IPOTESI[m] * oss) + 1) / (RIPETIZIONI + 1)
-        unita = '' if m == 'M1' else (' pt IV' if m.startswith('M2') else '')
         k = 100 if m.startswith('M3') else 1
-        print(f'{m:7} {n1:5d} {n0:5d} {ev_.mean() * k:9.3f} {ct_.mean() * k:9.3f} {oss * k:8.3f} '
+        print(f'{m:7} {n1:5d} {n0:5d} {ev_.mean() * k:9.3f} {ct_.mean() * k:9.3f} {oss * k:8.3f} {aggr * k:9.3f} '
               f'{ev_.median() * k:8.3f} {ct_.median() * k:8.3f} {p2:8.4f} {p1:8.4f}  '
               f'{"negativo" if SEGNO_IPOTESI[m] < 0 else "positivo"} -> {"sì" if np.sign(oss) == SEGNO_IPOTESI[m] else "no"}')
 
@@ -256,11 +270,13 @@ def tabella(t, titolo, perm=True):
 print()
 print('=== 3. Test (lettura intermedia: il verdetto resta all\'8/1/2027) ===')
 print('M1 in multipli del movimento implicito; M2 in punti di volatilità (IV x 100); M3 in %.')
+print('diff g. = media sugli eventi di (evento - media controlli dello stesso giorno), statistica del test;')
+print('diff aggr = media eventi - media controlli senza appaiare i giorni (prima versione, solo per trasparenza).')
 tabella(tab, 'tutti gli eventi con t+20')
 
 # due metà per data (giorni interi)
 cum = ne.groupby('data').size().cumsum()
-taglio = cum.index[np.searchsorted(cum.to_numpy(), len(ne) / 2)]
+taglio = cum.index[np.argmin(np.abs(cum.to_numpy() - len(ne) / 2))]
 prima = tab[tab.data <= taglio]
 seconda = tab[tab.data > taglio]
 print()
@@ -285,3 +301,36 @@ else:
 print()
 print('=== 4. Criteri della sezione 3 (stato alla prima lettura) ===')
 print(f'eventi con 20 sedute: {len(ne)} (servono 100)')
+
+print()
+print('=== 5. Quando si arriva a 100 eventi con 20 sedute ===')
+print(f'eventi dal {SEDUTE[IDX[SEDUTE[-1]] - 19]} in poi: la seduta t+20 cade dopo il {SEDUTE[-1]}, '
+      f'quindi dentro il buco della Cboe: non avranno mai le 20 sedute ({(~ev.t20).sum()} eventi persi per M2_20 e M3_20)')
+FESTIVI = {dt.date(2026, 12, 25), dt.date(2027, 1, 1), dt.date(2027, 1, 18), dt.date(2027, 2, 15),
+           dt.date(2027, 3, 26), dt.date(2027, 5, 31)}       # NYSE: Natale, Capodanno, MLK, Presidents, Venerdì santo, Memorial
+
+
+def sedute_da(inizio, n):
+    out, d = [], inizio
+    while len(out) < n:
+        if d.weekday() < 5 and d not in FESTIVI:
+            out.append(d)
+        d += dt.timedelta(days=1)
+    return out
+
+
+mancano = 100 - len(ne)
+storia = per_giorno[[d for d in SEDUTE if d - dt.timedelta(days=35) >= INIZIO_ARCHIVIO]]
+dal3nov = per_giorno[[d for d in SEDUTE if d >= dt.date(2026, 11, 3)]]
+ritmi = {'storia di 35 giorni completa (13-18/11)': storia.mean(),
+         'dal 3/11 (almeno 25 giorni di storia)': dal3nov.mean(),
+         'tutte le sedute escluso il 9/10 (storia corta: sovrastima)': media_tutte}
+for ripresa in (dt.date(2026, 12, 7), dt.date(2027, 1, 4)):
+    print(f'se la raccolta Cboe riparte il {ripresa}: mancano {mancano} eventi')
+    for nome, r in ritmi.items():
+        n_sed = int(np.ceil(mancano / r))
+        s_ev = sedute_da(ripresa, n_sed)
+        ultimo_evento = s_ev[-1]
+        fine = sedute_da(ultimo_evento + dt.timedelta(days=1), 20)[-1]
+        print(f'  ritmo {r:.2f} eventi/seduta, {nome}: {n_sed} sedute di eventi (fino al {ultimo_evento}), '
+              f'100° evento con 20 sedute il {fine}')
