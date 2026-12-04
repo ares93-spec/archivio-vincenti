@@ -89,6 +89,13 @@
   "primo": "2026-10-09",
   "ultimo": "2026-11-27"
  },
+ "AGX": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-04",
+  "ultimo": "2026-12-04"
+ },
  "AIXI": {
   "gruppi": [
    "controllo"
@@ -380,6 +387,13 @@
   "primo": "2026-10-14",
   "ultimo": "2026-11-27"
  },
+ "CCTG": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-04",
+  "ultimo": "2026-12-04"
+ },
  "CD": {
   "gruppi": [
    "controllo",
@@ -449,7 +463,7 @@
    "folla"
   ],
   "primo": "2026-10-14",
-  "ultimo": "2026-11-27"
+  "ultimo": "2026-12-04"
  },
  "CP": {
   "gruppi": [
@@ -498,7 +512,7 @@
    "controllo"
   ],
   "primo": "2026-11-12",
-  "ultimo": "2026-11-18"
+  "ultimo": "2026-12-04"
  },
  "CTO": {
   "gruppi": [
@@ -945,6 +959,13 @@
   "primo": "2026-10-09",
   "ultimo": "2026-11-25"
  },
+ "INFQ": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-04",
+  "ultimo": "2026-12-04"
+ },
  "INOD": {
   "gruppi": [
    "controllo"
@@ -991,7 +1012,7 @@
    "folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-03"
+  "ultimo": "2026-12-04"
  },
  "IREN": {
   "gruppi": [
@@ -1339,6 +1360,13 @@
   "primo": "2026-10-09",
   "ultimo": "2026-12-03"
  },
+ "NGL": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-04",
+  "ultimo": "2026-12-04"
+ },
  "NKE": {
   "gruppi": [
    "folla",
@@ -1420,7 +1448,7 @@
    "controllo"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-03"
+  "ultimo": "2026-12-04"
  },
  "OUT": {
   "gruppi": [
@@ -1434,7 +1462,7 @@
    "controllo"
   ],
   "primo": "2026-11-24",
-  "ultimo": "2026-11-24"
+  "ultimo": "2026-12-04"
  },
  "PANW": {
   "gruppi": [
@@ -1817,7 +1845,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-13",
-  "ultimo": "2026-11-06"
+  "ultimo": "2026-12-04"
  },
  "SOXX": {
   "gruppi": [
@@ -1879,7 +1907,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-19",
-  "ultimo": "2026-12-01"
+  "ultimo": "2026-12-04"
  },
  "SU": {
   "gruppi": [
@@ -2128,7 +2156,7 @@
    "controllo"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-11-27"
+  "ultimo": "2026-12-04"
  },
  "WB": {
   "gruppi": [
