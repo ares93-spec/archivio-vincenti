@@ -195,6 +195,13 @@
   "primo": "2026-11-16",
   "ultimo": "2026-11-25"
  },
+ "ASIC": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-09",
+  "ultimo": "2026-12-09"
+ },
  "ASML": {
   "gruppi": [
    "controllo",
@@ -219,6 +226,13 @@
   ],
   "primo": "2026-12-08",
   "ultimo": "2026-12-08"
+ },
+ "AUID": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-09",
+  "ultimo": "2026-12-09"
  },
  "AVAV": {
   "gruppi": [
@@ -427,7 +441,7 @@
    "controllo"
   ],
   "primo": "2026-11-10",
-  "ultimo": "2026-11-10"
+  "ultimo": "2026-12-09"
  },
  "COHR": {
   "gruppi": [
@@ -676,7 +690,7 @@
    "controllo"
   ],
   "primo": "2026-10-26",
-  "ultimo": "2026-12-03"
+  "ultimo": "2026-12-09"
  },
  "FAST": {
   "gruppi": [
@@ -884,7 +898,7 @@
    "folla"
   ],
   "primo": "2026-10-29",
-  "ultimo": "2026-12-04"
+  "ultimo": "2026-12-09"
  },
  "HTZ": {
   "gruppi": [
@@ -1016,7 +1030,7 @@
    "controllo"
   ],
   "primo": "2026-12-04",
-  "ultimo": "2026-12-04"
+  "ultimo": "2026-12-09"
  },
  "JOB": {
   "gruppi": [
@@ -1192,7 +1206,7 @@
    "controllo"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-11-20"
+  "ultimo": "2026-12-09"
  },
  "MD": {
   "gruppi": [
@@ -1451,7 +1465,7 @@
    "controllo"
   ],
   "primo": "2026-11-24",
-  "ultimo": "2026-12-04"
+  "ultimo": "2026-12-09"
  },
  "PANW": {
   "gruppi": [
@@ -1620,7 +1634,7 @@
    "picco"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-03"
+  "ultimo": "2026-12-09"
  },
  "RKT": {
   "gruppi": [
