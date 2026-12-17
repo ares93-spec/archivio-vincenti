@@ -200,7 +200,7 @@
    "controllo"
   ],
   "primo": "2026-11-04",
-  "ultimo": "2026-12-08"
+  "ultimo": "2026-12-16"
  },
  "ARQQ": {
   "gruppi": [
@@ -442,7 +442,7 @@
    "controllo"
   ],
   "primo": "2026-11-09",
-  "ultimo": "2026-12-11"
+  "ultimo": "2026-12-16"
  },
  "CIBR": {
   "gruppi": [
@@ -472,6 +472,13 @@
   "primo": "2026-11-04",
   "ultimo": "2026-11-19"
  },
+ "CORN": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-16",
+  "ultimo": "2026-12-16"
+ },
  "COST": {
   "gruppi": [
    "controllo",
@@ -496,7 +503,7 @@
    "folla"
   ],
   "primo": "2026-11-17",
-  "ultimo": "2026-12-04"
+  "ultimo": "2026-12-16"
  },
  "CRWD": {
   "gruppi": [
@@ -567,7 +574,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-22",
-  "ultimo": "2026-12-09"
+  "ultimo": "2026-12-16"
  },
  "DDOG": {
   "gruppi": [
@@ -737,6 +744,13 @@
   "primo": "2026-11-13",
   "ultimo": "2026-12-03"
  },
+ "FRVO": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-16",
+  "ultimo": "2026-12-16"
+ },
  "FTC": {
   "gruppi": [
    "controllo"
@@ -779,6 +793,13 @@
   ],
   "primo": "2026-11-11",
   "ultimo": "2026-12-01"
+ },
+ "GLP": {
+  "gruppi": [
+   "folla"
+  ],
+  "primo": "2026-12-16",
+  "ultimo": "2026-12-16"
  },
  "GM": {
   "gruppi": [
@@ -886,7 +907,7 @@
    "controllo"
   ],
   "primo": "2026-11-09",
-  "ultimo": "2026-11-19"
+  "ultimo": "2026-12-16"
  },
  "HOOD": {
   "gruppi": [
@@ -935,7 +956,7 @@
    "folla"
   ],
   "primo": "2026-10-13",
-  "ultimo": "2026-12-01"
+  "ultimo": "2026-12-16"
  },
  "IBKR": {
   "gruppi": [
@@ -1004,7 +1025,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-15"
+  "ultimo": "2026-12-16"
  },
  "INTU": {
   "gruppi": [
@@ -1175,7 +1196,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-10"
+  "ultimo": "2026-12-16"
  },
  "LUNR": {
   "gruppi": [
@@ -1291,7 +1312,7 @@
    "picco"
   ],
   "primo": "2026-10-15",
-  "ultimo": "2026-12-15"
+  "ultimo": "2026-12-16"
  },
  "MS": {
   "gruppi": [
@@ -1541,7 +1562,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-14"
+  "ultimo": "2026-12-16"
  },
  "PS": {
   "gruppi": [
@@ -1650,7 +1671,7 @@
    "picco"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-15"
+  "ultimo": "2026-12-16"
  },
  "RKT": {
   "gruppi": [
@@ -1685,7 +1706,7 @@
    "controllo"
   ],
   "primo": "2026-11-11",
-  "ultimo": "2026-12-14"
+  "ultimo": "2026-12-16"
  },
  "RRR": {
   "gruppi": [
@@ -1833,7 +1854,7 @@
    "folla"
   ],
   "primo": "2026-10-15",
-  "ultimo": "2026-12-14"
+  "ultimo": "2026-12-16"
  },
  "SNAP": {
   "gruppi": [
@@ -2061,7 +2082,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-11"
+  "ultimo": "2026-12-16"
  },
  "UNH": {
   "gruppi": [
