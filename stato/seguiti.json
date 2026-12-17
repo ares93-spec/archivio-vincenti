@@ -49,7 +49,7 @@
    "controllo"
   ],
   "primo": "2026-11-20",
-  "ultimo": "2026-11-20"
+  "ultimo": "2026-12-16"
  },
  "AD": {
   "gruppi": [
@@ -230,7 +230,7 @@
    "folla"
   ],
   "primo": "2026-10-12",
-  "ultimo": "2026-12-14"
+  "ultimo": "2026-12-16"
  },
  "ASTS": {
   "gruppi": [
@@ -621,7 +621,7 @@
    "controllo"
   ],
   "primo": "2026-10-21",
-  "ultimo": "2026-11-25"
+  "ultimo": "2026-12-16"
  },
  "DNUT": {
   "gruppi": [
@@ -792,7 +792,7 @@
    "controllo"
   ],
   "primo": "2026-11-11",
-  "ultimo": "2026-12-01"
+  "ultimo": "2026-12-16"
  },
  "GLP": {
   "gruppi": [
@@ -1144,6 +1144,13 @@
   "primo": "2026-11-10",
   "ultimo": "2026-11-19"
  },
+ "LIDR": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-16",
+  "ultimo": "2026-12-16"
+ },
  "LINK": {
   "gruppi": [
    "controllo",
@@ -1174,6 +1181,13 @@
   ],
   "primo": "2026-11-02",
   "ultimo": "2026-12-15"
+ },
+ "LMND": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-16",
+  "ultimo": "2026-12-16"
  },
  "LOOP": {
   "gruppi": [
@@ -1478,7 +1492,7 @@
    "controllo"
   ],
   "primo": "2026-11-05",
-  "ultimo": "2026-12-10"
+  "ultimo": "2026-12-16"
  },
  "PAC": {
   "gruppi": [
@@ -1624,6 +1638,13 @@
   ],
   "primo": "2026-12-14",
   "ultimo": "2026-12-14"
+ },
+ "RBA": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-16",
+  "ultimo": "2026-12-16"
  },
  "RBRK": {
   "gruppi": [
@@ -1805,7 +1826,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-14"
+  "ultimo": "2026-12-16"
  },
  "SH": {
   "gruppi": [
@@ -1828,7 +1849,7 @@
    "folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-15"
+  "ultimo": "2026-12-16"
  },
  "SMA": {
   "gruppi": [
@@ -1948,13 +1969,20 @@
   "primo": "2026-12-03",
   "ultimo": "2026-12-03"
  },
+ "SSTK": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-16",
+  "ultimo": "2026-12-16"
+ },
  "STX": {
   "gruppi": [
    "controllo",
    "picco+folla"
   ],
   "primo": "2026-10-19",
-  "ultimo": "2026-12-04"
+  "ultimo": "2026-12-16"
  },
  "SU": {
   "gruppi": [
