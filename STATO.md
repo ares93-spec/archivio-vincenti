@@ -1,10 +1,10 @@
 # Stato dell'archivio
 
-Ultimo giro: **20/12/2026 01:00** ora italiana (9.9 minuti).
+Ultimo giro: **21/12/2026 01:43** ora italiana (9.6 minuti).
 
 | Fonte | Esito | Dettaglio |
 |---|---|---|
-| ApeWisdom | ✅ | 1232 righe (696 titoli in all-stocks), 23 KB |
+| ApeWisdom | ✅ | 1050 righe (605 titoli in all-stocks), 19 KB |
 | Cboe | ✅ | saltata: oggi la borsa americana è chiusa |
 | Polymarket | ❌ | classifica OVERALL/DAY/PNL: 410 Client Error: Gone for url: https://data-api.polymarket.com/v1/leaderboard?c |
 | Polymarket | ❌ | classifica OVERALL/WEEK/PNL: 410 Client Error: Gone for url: https://data-api.polymarket.com/v1/leaderboard?c |
@@ -20,12 +20,12 @@ Ultimo giro: **20/12/2026 01:00** ora italiana (9.9 minuti).
 | Polymarket | ❌ | classifica TECH/MONTH/PNL: 410 Client Error: Gone for url: https://data-api.polymarket.com/v1/leaderboard?c |
 | Polymarket | ❌ | classifica CULTURE/MONTH/PNL: 410 Client Error: Gone for url: https://data-api.polymarket.com/v1/leaderboard?c |
 | Polymarket | ❌ | nessuna classifica letta |
-| Hyperliquid | ✅ | classifica: 48441 conti, salvati 15584 rilevanti, 802 KB |
-| Hyperliquid | ✅ | vault: 9482 (6466 chiusi), salvati 1541, 118 KB |
-| Hyperliquid | ✅ | pannello: 194 wallet, 2266 posizioni aperte, 14615 fill, 22 ad alta frequenza esclusi, 0 errori, 75 KB + 361 KB |
+| Hyperliquid | ✅ | classifica: 48452 conti, salvati 15459 rilevanti, 808 KB |
+| Hyperliquid | ✅ | vault: 9482 (6469 chiusi), salvati 1540, 118 KB |
+| Hyperliquid | ✅ | pannello: 193 wallet, 2061 posizioni aperte, 21386 fill, 18 ad alta frequenza esclusi, 0 errori, 68 KB + 550 KB |
 
-Archivio: **96,5 MB** in totale.
+Archivio: **98,0 MB** in totale.
 
-Giorni registrati: **69**, dal 2026-10-09 al 2026-12-19.
+Giorni registrati: **70**, dal 2026-10-09 al 2026-12-20.
 
 Calendario delle analisi e regole: vedi [README.md](README.md).
