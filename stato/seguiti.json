@@ -35,7 +35,7 @@
    "controllo"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-18"
+  "ultimo": "2026-12-21"
  },
  "ABB": {
   "gruppi": [
@@ -129,7 +129,7 @@
    "controllo"
   ],
   "primo": "2026-10-14",
-  "ultimo": "2026-12-11"
+  "ultimo": "2026-12-21"
  },
  "AMBA": {
   "gruppi": [
@@ -143,7 +143,7 @@
    "controllo"
   ],
   "primo": "2026-10-16",
-  "ultimo": "2026-12-17"
+  "ultimo": "2026-12-21"
  },
  "AMD": {
   "gruppi": [
@@ -370,7 +370,7 @@
    "folla"
   ],
   "primo": "2026-11-25",
-  "ultimo": "2026-12-16"
+  "ultimo": "2026-12-21"
  },
  "CABA": {
   "gruppi": [
@@ -514,7 +514,7 @@
    "folla"
   ],
   "primo": "2026-10-12",
-  "ultimo": "2026-12-18"
+  "ultimo": "2026-12-21"
  },
  "CSCO": {
   "gruppi": [
@@ -951,7 +951,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-19",
-  "ultimo": "2026-12-18"
+  "ultimo": "2026-12-21"
  },
  "IBM": {
   "gruppi": [
@@ -1053,7 +1053,7 @@
    "controllo"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-14"
+  "ultimo": "2026-12-21"
  },
  "IVVD": {
   "gruppi": [
@@ -1090,7 +1090,7 @@
    "controllo"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-08"
+  "ultimo": "2026-12-21"
  },
  "KO": {
   "gruppi": [
@@ -1287,7 +1287,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-18"
+  "ultimo": "2026-12-21"
  },
  "MO": {
   "gruppi": [
@@ -1792,7 +1792,7 @@
    "folla"
   ],
   "primo": "2026-10-14",
-  "ultimo": "2026-12-09"
+  "ultimo": "2026-12-21"
  },
  "SA": {
   "gruppi": [
@@ -2073,7 +2073,7 @@
    "controllo"
   ],
   "primo": "2026-10-20",
-  "ultimo": "2026-12-16"
+  "ultimo": "2026-12-21"
  },
  "TSLA": {
   "gruppi": [
