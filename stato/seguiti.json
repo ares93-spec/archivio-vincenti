@@ -18,7 +18,7 @@
    "controllo"
   ],
   "primo": "2026-12-14",
-  "ultimo": "2026-12-14"
+  "ultimo": "2026-12-22"
  },
  "AAOI": {
   "gruppi": [
@@ -745,6 +745,13 @@
   "primo": "2026-12-16",
   "ultimo": "2026-12-16"
  },
+ "FSLR": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-22",
+  "ultimo": "2026-12-22"
+ },
  "GD": {
   "gruppi": [
    "controllo"
@@ -1232,7 +1239,7 @@
    "controllo"
   ],
   "primo": "2026-11-25",
-  "ultimo": "2026-12-11"
+  "ultimo": "2026-12-22"
  },
  "MAGA": {
   "gruppi": [
@@ -1295,7 +1302,7 @@
    "controllo"
   ],
   "primo": "2026-11-24",
-  "ultimo": "2026-11-25"
+  "ultimo": "2026-12-22"
  },
  "MOBX": {
   "gruppi": [
@@ -1582,7 +1589,7 @@
    "controllo"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-21"
+  "ultimo": "2026-12-22"
  },
  "PLUG": {
   "gruppi": [
@@ -1704,7 +1711,7 @@
    "controllo"
   ],
   "primo": "2026-12-21",
-  "ultimo": "2026-12-21"
+  "ultimo": "2026-12-22"
  },
  "RKLB": {
   "gruppi": [
@@ -1857,7 +1864,7 @@
    "folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-18"
+  "ultimo": "2026-12-22"
  },
  "SMA": {
   "gruppi": [
@@ -1938,7 +1945,7 @@
    "picco"
   ],
   "primo": "2026-10-12",
-  "ultimo": "2026-12-14"
+  "ultimo": "2026-12-22"
  },
  "SPCE": {
   "gruppi": [
@@ -2067,7 +2074,7 @@
    "controllo"
   ],
   "primo": "2026-10-20",
-  "ultimo": "2026-12-21"
+  "ultimo": "2026-12-22"
  },
  "TSLA": {
   "gruppi": [
@@ -2368,7 +2375,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-21"
+  "ultimo": "2026-12-22"
  },
  "ZS": {
   "gruppi": [
