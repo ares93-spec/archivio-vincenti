@@ -176,7 +176,7 @@
    "picco"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-14"
+  "ultimo": "2026-12-30"
  },
  "ARM": {
   "gruppi": [
@@ -213,7 +213,7 @@
    "folla"
   ],
   "primo": "2026-10-12",
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-30"
  },
  "ASTS": {
   "gruppi": [
@@ -477,7 +477,8 @@
  },
  "CPA": {
   "gruppi": [
-   "controllo"
+   "controllo",
+   "folla"
   ],
   "primo": "2026-12-30",
   "ultimo": "2026-12-30"
@@ -532,6 +533,13 @@
   "primo": "2026-12-30",
   "ultimo": "2026-12-30"
  },
+ "DAX": {
+  "gruppi": [
+   "controllo"
+  ],
+  "primo": "2026-12-30",
+  "ultimo": "2026-12-30"
+ },
  "DAY": {
   "gruppi": [
    "controllo",
@@ -554,7 +562,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-22",
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-30"
  },
  "DDOG": {
   "gruppi": [
@@ -715,7 +723,7 @@
    "picco+folla"
   ],
   "primo": "2026-10-20",
-  "ultimo": "2026-12-15"
+  "ultimo": "2026-12-30"
  },
  "FRMI": {
   "gruppi": [
@@ -1057,7 +1065,7 @@
    "picco"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-29"
+  "ultimo": "2026-12-30"
  },
  "IQ": {
   "gruppi": [
@@ -1105,7 +1113,7 @@
    "controllo"
   ],
   "primo": "2026-10-09",
-  "ultimo": "2026-12-29"
+  "ultimo": "2026-12-30"
  },
  "KO": {
   "gruppi": [
@@ -1343,10 +1351,11 @@
  "MRNA": {
   "gruppi": [
    "picco+folla",
-   "controllo"
+   "controllo",
+   "folla"
   ],
   "primo": "2026-12-17",
-  "ultimo": "2026-12-29"
+  "ultimo": "2026-12-30"
  },
  "MRVL": {
   "gruppi": [
@@ -1638,7 +1647,7 @@
    "controllo"
   ],
   "primo": "2026-12-10",
-  "ultimo": "2026-12-10"
+  "ultimo": "2026-12-30"
  },
  "PUMP": {
   "gruppi": [
